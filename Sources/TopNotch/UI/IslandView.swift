@@ -103,9 +103,12 @@ struct CompactActivityView: View {
                 .foregroundStyle(.orange)
                 .symbolEffect(.bounce, value: env.timer.isFinished)
         case .call:
-            Image(systemName: env.calls.activeCall?.symbol ?? "phone.fill")
-                .font(.system(size: 12, weight: .bold))
-                .foregroundStyle(.green)
+            HStack(spacing: 4) {
+                Image(systemName: env.calls.activeCall?.symbol ?? "phone.fill")
+                    .font(.system(size: 11, weight: .bold))
+                    .foregroundStyle(.green)
+                Waveform(color: .green, playing: true, bars: 3, maxHeight: 10)
+            }
         case .privacy:
             Image(systemName: env.calls.cameraActive ? "video.fill" : "mic.fill")
                 .font(.system(size: 12, weight: .bold))
@@ -221,6 +224,7 @@ struct PeekView: View {
                 Image(systemName: symbol).foregroundStyle(.green)
                 Text(verbatim: name)
                 Spacer()
+                Waveform(color: .green, playing: true, maxHeight: 12)
                 Text("In call").foregroundStyle(.green)
             case .track:
                 ArtworkView(image: env.media.artwork, size: 24, corner: 5)

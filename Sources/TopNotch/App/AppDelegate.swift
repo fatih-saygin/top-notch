@@ -30,10 +30,12 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         // TN_SNAPSHOT=/path.png opens the island, saves a picture of it and quits (for design checks).
         if let path = ProcessInfo.processInfo.environment["TN_SNAPSHOT"] {
             let onboardingRun = ProcessInfo.processInfo.environment["TN_ONBOARDING"] != nil
-            if !onboardingRun {
+            let keepClosed = ProcessInfo.processInfo.environment["TN_SNAPSHOT_CLOSED"] != nil
+            if !onboardingRun && !keepClosed {
                 DispatchQueue.main.asyncAfter(deadline: .now() + 1.5) { [env] in env.island.open() }
             }
-            DispatchQueue.main.asyncAfter(deadline: .now() + 3.5) { [weak self] in
+            let delay = Double(ProcessInfo.processInfo.environment["TN_SNAPSHOT_DELAY"] ?? "") ?? 3.5
+            DispatchQueue.main.asyncAfter(deadline: .now() + delay) { [weak self] in
                 if onboardingRun { self?.onboarding.snapshot(to: path) } else { self?.islandWindow?.snapshot(to: path) }
                 NSApp.terminate(nil)
             }

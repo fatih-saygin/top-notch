@@ -105,7 +105,7 @@ if it needs a live activity, and a card in `HomeTab`.
 
 `TN_SNAPSHOT=/tmp/island.png build/TopNotch.app/Contents/MacOS/TopNotch` opens the island,
 saves a picture of it and quits. Add `TN_ONBOARDING=1 TN_ONBOARDING_STEP=0…4` to capture a page of
-the setup assistant instead.
+the setup assistant instead, or `TN_SNAPSHOT_CLOSED=1` to capture the closed island.
 
 ## License
 

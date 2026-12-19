@@ -17,7 +17,12 @@ struct CallCard: View {
             .frame(width: 64, height: 64)
 
             VStack(alignment: .leading, spacing: 4) {
-                Text(verbatim: calls.activeCall?.name ?? "").font(.system(size: 15, weight: .semibold)).lineLimit(1)
+                HStack(spacing: 4) {
+                    Text(verbatim: calls.activeCall?.name ?? "").font(.system(size: 15, weight: .semibold)).lineLimit(1)
+                    Spacer(minLength: 4)
+                    // Same equalizer as Now Playing, in call green.
+                    Waveform(color: .green, playing: true, maxHeight: 12)
+                }
                 HStack(spacing: 6) {
                     Circle().fill(Color.green).frame(width: 6, height: 6)
                     CallDurationText(start: calls.callStart)
