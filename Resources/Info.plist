@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleLocalizations</key><array><string>en</string><string>tr</string></array>
+    <key>CFBundleExecutable</key><string>TopNotch</string>
+    <key>CFBundleIdentifier</key><string>io.github.fatih-saygin.topnotch</string>
+    <key>CFBundleName</key><string>TopNotch</string>
+    <key>CFBundleDisplayName</key><string>Top Notch</string>
+    <key>CFBundleIconFile</key><string>AppIcon</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1.0</string>
+    <key>NSHumanReadableCopyright</key><string>© 2026 Fatih Saygın. GPL-3.0.</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSUIElement</key><true/>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Top Notch talks to Spotify and Music to show and control what is playing, and to your browser to detect an active Google Meet call.</string>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>Top Notch shows your upcoming events and meeting links in the notch.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>Top Notch shows your upcoming events and meeting links in the notch.</string>
+</dict>
+</plist>

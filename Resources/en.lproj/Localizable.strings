@@ -1,0 +1,5 @@
+/* English is the development language: keys are already English. Plural-free format keys: */
+"in %lld min" = "in %lld min";
+"%lld min" = "%lld min";
+"%lld%%" = "%lld%%";
+"%lld min before" = "%lld min before";
